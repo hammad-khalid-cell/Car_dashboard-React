@@ -5,7 +5,7 @@ import user from "../assets/dashboard/user.png";
 const Navbar = () => {
   return (
     <div className="w-full">
-      <nav className="flex flex-col md:flex-row justify-between items-center  mb-6 bg-white py-3 px-2 w-full flex-1 ">
+      <nav className="flex flex-col md:flex-row justify-between items-center  mb-6 bg-white py-3 px-2  flex-1 ">
         <div className="w-full md:w-auto mb-4 md:mb-0">
           <form className="w-full max-w-md">
             <div className="relative">

@@ -9,9 +9,9 @@ const LayoutMain = () => {
     <div className='flex min-h-screen bg-gray-100'>
         
         <SideBar/>
+        <div className='w-full'>
+
         <Navbar/>
-        
-        <div>
             <Outlet/>
         </div>
         
