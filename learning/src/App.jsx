@@ -1,8 +1,4 @@
-
-import './App.css';
 import { Route, Routes } from 'react-router-dom';
-
-
 import Assets from "./pages/Assets";
 import Bookings  from "./pages/Bookings";
 import Dashboard from './pages/Dashboard';
