@@ -6,12 +6,11 @@ import React from 'react'
 
 const LayoutMain = () => {
   return (
-    <div className='flex'>
+    <div className='flex min-h-screen bg-gray-100'>
         
         <SideBar/>
-        <div>
         <Navbar/>
-        </div>
+        
         <div>
             <Outlet/>
         </div>
