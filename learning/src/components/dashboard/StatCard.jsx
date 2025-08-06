@@ -1,5 +1,6 @@
 import React from 'react';
 
+
 const StatCard = ({ title, iconSrc, chartSrc, bgColor, textColor }) => {
   return (
     <div className={`${bgColor} rounded-xl p-6 flex flex-col items-center shadow-lg`}>
@@ -14,6 +15,7 @@ const StatCard = ({ title, iconSrc, chartSrc, bgColor, textColor }) => {
         alt={`${title} Chart`}
         className="w-32 h-32"
       />
+       
     </div>
   );
 };

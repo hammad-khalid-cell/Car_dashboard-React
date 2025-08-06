@@ -1,6 +1,6 @@
 import React from 'react';
 
-const CarRecommendationCard = ({ bgColor, recommendation, carName, carImageSrc, mileage, gearIcon, lightningIcon, price }) => {
+const CarRecommendationCard = ({ bgColor, recommendation, carName, carImageSrc, mileage,  price }) => {
   return (
     <div className={`${bgColor} px-6 rounded-xl shadow-lg flex flex-col justify-center items-start text-center`}>
       <div className="flex justify-between items-center w-full mb-4">
@@ -51,7 +51,7 @@ const CarRecommendationCard = ({ bgColor, recommendation, carName, carImageSrc, 
           </div>
           <div className="flex items-center">
             {/* Gear icon (passed as prop if needed, or static if always the same) */}
-            {gearIcon || (
+            { (
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-4 w-4 mr-1"
@@ -76,7 +76,7 @@ const CarRecommendationCard = ({ bgColor, recommendation, carName, carImageSrc, 
           </div>
           <div className="flex items-center">
             {/* Lightning bolt icon (passed as prop if needed, or static if always the same) */}
-            {lightningIcon || (
+            { (
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-4 w-4 mr-1"
