@@ -8,7 +8,7 @@ const StatCard = ({ title, iconSrc, chartSrc, bgColor, textColor }) => {
         src={iconSrc}
         alt={`${title} Icon`}
       />
-      <h5 className={`mb-4 text-2xl font-semibold ${textColor}`}>{title}</h5>
+      <p className={`mb-4 text-2xl font-bold ${textColor}`}>{title}</p>
       <img
         src={chartSrc}
         alt={`${title} Chart`}
