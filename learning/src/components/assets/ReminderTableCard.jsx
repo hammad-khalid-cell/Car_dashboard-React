@@ -25,7 +25,7 @@ const ReminderTableCard = () => {
     <div className="col-span-1 md:col-span-2 bg-white rounded-xl p-6 shadow-lg">
       {/* Header */}
       <div className="flex justify-between items-center mb-4">
-        <h2 className="text-lg font-semibold text-gray-800">Reminder</h2>
+        <p className="text-lg font-bold text-gray-800">Reminder</p>
         <button className="bg-purple-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-purple-700 transition-colors duration-200 shadow-sm">
           + Add New
         </button>
