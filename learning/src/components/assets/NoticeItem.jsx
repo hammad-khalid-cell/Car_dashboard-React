@@ -7,7 +7,7 @@ const NoticeItem = ({ iconSrc, date, description, statusText, statusBgColor, tim
         <img src={iconSrc} alt="Notice Icon" className="w-5 h-5" />
       </div>
       <div className="flex-1 max-w-sm">
-        <p className="font-semibold text-[13px] text-gray-800 w-max">{date}</p>
+        <p className="font-bold text-[13px] text-gray-800 w-max">{date}</p>
         <p className="text-sm text-gray-600 mb-1">{description}</p>
         {statusText && (
           <p className={`text-xs text-white ${statusBgColor} font-medium px-3 py-1 rounded-lg w-max`}>

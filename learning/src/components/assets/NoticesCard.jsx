@@ -1,11 +1,14 @@
 import React from 'react';
-import NoticeItem from './NoticeItem'; // Adjust path as needed
+import NoticeItem from './NoticeItem';
+import message from "../../assets/assets/message.png";
+import exclamation from "../../assets/assets/exclamation.png";
+import driver from "../../assets/assets/driver.png";
 
 const NoticesCard = () => {
   const notices = [
     {
       id: 1,
-      iconSrc: "/images/assets/message.png",
+      iconSrc: message,
       date: "Monday, 6th April 2020",
       description: "Book for General Service",
       statusText: "COMPLETED",
@@ -13,14 +16,14 @@ const NoticesCard = () => {
     },
     {
       id: 2,
-      iconSrc: "/images/assets/exclamation.png",
+      iconSrc:exclamation,
       date: "Thursday, 24th October 2021",
       description: "Vehicle LV 001 has been marked for recall.",
       timestamp: "14:07 - 21/11/2021",
     },
     {
       id: 3,
-      iconSrc: "/images/assets/driver.png",
+      iconSrc: driver,
       date: "Monday, 13th August 2018",
       description: "Maintenance Completed, Collect",
       timestamp: "14:07 - 21/11/2021",
