@@ -1,13 +1,14 @@
 import React from 'react';
 import SensorItem from './SensorItem'; // Adjust path as needed
+import buy from "../../assets/assets/buy.png";
 
 const SensorsCard = () => {
   const sensors = [
-    { id: "check1", label: "Asset - Fuel Consumed (10)", iconSrc: "/images/dashboard/buy.png" },
-    { id: "check2", label: "Asset - Odometer (km)", iconSrc: "/images/dashboard/buy.png" },
-    { id: "check3", label: "Asset - Runtime(km)", iconSrc: "/images/dashboard/buy.png" },
-    { id: "check4", label: "Asset - Speed(hr)", iconSrc: "/images/dashboard/buy.png" },
-    { id: "check5", label: "Asset - Temperature (degree)", iconSrc: "/images/dashboard/buy.png" },
+    { id: "check1", label: "Asset - Fuel Consumed (10)", iconSrc:buy },
+    { id: "check2", label: "Asset - Odometer (km)", iconSrc: buy },
+    { id: "check3", label: "Asset - Runtime(km)", iconSrc: buy },
+    { id: "check4", label: "Asset - Speed(hr)", iconSrc: buy },
+    { id: "check5", label: "Asset - Temperature (degree)", iconSrc: buy},
   ];
 
   return (

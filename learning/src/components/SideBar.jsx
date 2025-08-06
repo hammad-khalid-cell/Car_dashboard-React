@@ -7,7 +7,7 @@ import car from "../assets/dashboard/car.png";
 import assets from "../assets/dashboard/assestslogo.png";
 import sell from "../assets/dashboard/sell.png";
 import services from "../assets/dashboard/services.png";
-import buy from "../assets/dashboard/buy.png";
+import buy from "../assets/assets/buy.png";
 import calender from "../assets/dashboard/calender.png";
 import message from "../assets/dashboard/message.png";
 import line from "../assets/dashboard/line.png";
